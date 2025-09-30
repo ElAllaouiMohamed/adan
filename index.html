@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Noir — Smooth Parallax</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- one global black background (no alternating colors) -->
+  <div class="bg-stars" aria-hidden="true"></div>
+  <div class="bg-noise" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" data-reveal="top" data-parallax>
+    <div class="nav__wrap">
+      <a class="logo" href="#" aria-label="Noir home">
+        <svg viewBox="0 0 120 32" class="logo__svg" aria-hidden="true">
+          <circle cx="16" cy="16" r="8" fill="white" />
+          <text x="32" y="21" font-family="Inter,system-ui" font-size="16" fill="white" font-weight="800" letter-spacing="0.5">noir</text>
+        </svg>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#features" class="link">Features</a>
+        <a href="#studio" class="link">Studio</a>
+        <a href="#showcase" class="link">Showcase</a>
+        <a href="#pricing" class="link">Pricing</a>
+        <a href="#faq" class="link">FAQ</a>
+      </nav>
+      <a class="btn-jet" href="#get-started">Get Started</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__inner">
+      <h1 class="title" data-reveal="up">Smooth <span class="ghost">Noir</span> Parallax.</h1>
+      <p class="subtitle" data-reveal="up">Velvet-black surfaces, gentle motion, zero color banding. Parallax that glides up, sections sliding softly from the sides.</p>
+
+      <div class="hero__cta" data-reveal="left">
+        <a href="#get-started" class="btn-jet btn-lg">Launch Studio</a>
+        <a href="#showcase" class="link-soft">View Showcase ↗</a>
+      </div>
+
+      <!-- parallax orbs (rise upwards) -->
+      <div class="orb orb--lg"  data-parallax data-speed="0.35" aria-hidden="true"></div>
+      <div class="orb orb--md"  data-parallax data-speed="0.45" aria-hidden="true"></div>
+      <div class="orb orb--sm"  data-parallax data-speed="0.55" aria-hidden="true"></div>
+    </div>
+
+    <!-- mock, rises subtly and tilts -->
+    <div class="mock wrap tilt" data-parallax data-speed="0.18" data-tilt="true">
+      <div class="mock__bar"><span class="d r"></span><span class="d y"></span><span class="d g"></span></div>
+      <div class="panel">
+        <div class="panel__row">
+          <div class="field">
+            <label>Landing page of</label>
+            <div class="input like-text">VR Headset, Vision Pro</div>
+          </div>
+          <div class="field">
+            <label>Style</label>
+            <div class="input like-text">Minimal, 3D, Commercial, Hyper-real</div>
+          </div>
+        </div>
+        <button class="btn-plain" id="heroGenerate">Generate</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="section">
+    <div class="wrap">
+      <header class="section__head" data-reveal="right">
+        <h2>Features</h2>
+        <p>Everything you need—nothing you don’t.</p>
+      </header>
+
+      <div class="grid grid-3">
+        <article class="card" data-reveal="left"><h3>Parallax Up</h3><p>Elements glide upward as you scroll — no jitter.</p></article>
+        <article class="card" data-reveal="up"><h3>Side Slides</h3><p>Sections enter softly from the sides with easing.</p></article>
+        <article class="card" data-reveal="right"><h3>Silky Scroll</h3><p>Lenis + GSAP = buttery smooth everywhere.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDIO -->
+  <section id="studio" class="section">
+    <div class="wrap">
+      <div class="studio">
+        <aside class="studio__aside" data-reveal="left">
+          <h4>Studio</h4>
+          <p>Cursor glow, subtle tilt, performance-optimized.</p>
+          <a class="btn-jet" href="#get-started">Open Studio</a>
+        </aside>
+        <div class="stage tilt" id="stage" data-tilt="true" data-reveal="right" aria-label="Interactive stage">
+          <div class="g g1"></div>
+          <div class="g g2"></div>
+          <div class="g g3"></div>
+          <div class="badge">Noir Engine</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWCASE -->
+  <section id="showcase" class="section">
+    <div class="wrap">
+      <header class="section__head" data-reveal="up">
+        <h2>Showcase</h2>
+        <p>Quiet, crisp snaps — one background, zero banding.</p>
+      </header>
+      <div class="masonry">
+        <div class="tile" data-reveal="left"></div>
+        <div class="tile" data-reveal="right"></div>
+        <div class="tile tall" data-reveal="up"></div>
+        <div class="tile" data-reveal="left"></div>
+        <div class="tile wide" data-reveal="right"></div>
+        <div class="tile tall" data-reveal="up"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="section">
+    <div class="wrap">
+      <header class="section__head" data-reveal="left">
+        <h2>Simple pricing</h2>
+        <p>Straightforward and flexible.</p>
+      </header>
+      <div class="grid grid-3">
+        <div class="price card" data-reveal="left">
+          <h3>Starter</h3>
+          <p class="price__val">€0</p>
+          <ul><li>25 renders/mo</li><li>Basic templates</li><li>Watermark</li></ul>
+          <a class="btn-jet" href="#get-started">Try Free</a>
+        </div>
+        <div class="price card price--pro" data-reveal="up">
+          <h3>Pro</h3>
+          <p class="price__val">€19<span>/mo</span></p>
+          <ul><li>Unlimited renders</li><li>Brand presets</li><li>HD export</li></ul>
+          <a class="btn-jet" href="#get-started">Go Pro</a>
+        </div>
+        <div class="price card" data-reveal="right">
+          <h3>Enterprise</h3>
+          <p class="price__val">Custom</p>
+          <ul><li>SAML SSO</li><li>On-prem renderer</li><li>Priority support</li></ul>
+          <a class="btn-jet" href="#get-started">Talk to Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <div class="wrap">
+      <header class="section__head" data-reveal="up"><h2>FAQ</h2></header>
+      <details class="qa" open data-reveal="left">
+        <summary>Is it browser-based?</summary>
+        <p>Yes. Everything runs locally with GPU acceleration.</p>
+      </details>
+      <details class="qa" data-reveal="right">
+        <summary>Can I export code?</summary>
+        <p>Export clean HTML/CSS blocks, ready for your stack.</p>
+      </details>
+      <details class="qa" data-reveal="up">
+        <summary>Accessibility?</summary>
+        <p>Motion adapts to system settings; color contrast is checked.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="get-started">
+    <div class="wrap">
+      <div class="cta" data-reveal="up">
+        <div>
+          <h4>Start building in Noir.</h4>
+          <p>Free plan available. Upgrade anytime.</p>
+        </div>
+        <a class="btn-jet btn-lg" href="#">Create Account</a>
+      </div>
+      <p class="copy">© 2025 Noir — crafted to glide.</p>
+    </div>
+  </footer>
+
+  <!-- GSAP + ScrollTrigger + Lenis (smooth scroll) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.0.44/dist/lenis.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
